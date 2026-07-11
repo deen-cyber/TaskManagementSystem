@@ -182,7 +182,7 @@ This project helped in understanding:
 
 **Deendayal Kumar**
 
-GitHub: https://github.com/den-cyber
+GitHub: https://github.com/deen-cyber
 
 ---
 
