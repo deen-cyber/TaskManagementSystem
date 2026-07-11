@@ -1,0 +1,99 @@
+/* ===========================
+   Login Page
+=========================== */
+
+.login-page{
+
+    margin:0;
+    padding:0;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+
+}
+
+/* Login Card */
+
+.login-card{
+
+    width:400px;
+    background:white;
+
+    padding:40px;
+
+    border-radius:15px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,0.25);
+
+}
+
+/* Heading */
+
+.login-card h1{
+
+    color:#0d6efd;
+    margin-bottom:10px;
+
+}
+
+.login-card h3{
+
+    text-align:center;
+    margin-bottom:25px;
+    color:#555;
+
+}
+
+/* Inputs */
+
+.login-card input{
+
+    width:100%;
+    padding:12px;
+
+    margin-top:8px;
+    margin-bottom:20px;
+
+    border:1px solid #ccc;
+
+    border-radius:6px;
+
+    font-size:16px;
+
+}
+
+/* Login Button */
+
+.login-card button{
+
+    width:100%;
+
+    background:#0d6efd;
+
+    color:white;
+
+    padding:12px;
+
+    border:none;
+
+    border-radius:6px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+}
+
+.login-card button:hover{
+
+    background:#084298;
+
+    transform:scale(1.03);
+
+}
