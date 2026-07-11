@@ -145,21 +145,8 @@ http://localhost/TaskManagementSystem/
 
 ## 📷 Screenshots
 
-### Login Page
+<img width="1191" height="862" alt="Screenshot 2026-07-11 at 4 22 45 PM" src="https://github.com/user-attachments/assets/6975700c-4637-49c8-a369-ebf72391999f" />
 
-_Add a screenshot here_
-
-### Dashboard
-
-_Add a screenshot here_
-
-### Task List
-
-_Add a screenshot here_
-
-### Edit Task
-
-_Add a screenshot here_
 
 ---
 
